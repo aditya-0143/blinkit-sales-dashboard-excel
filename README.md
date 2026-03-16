@@ -30,4 +30,4 @@ This project analyzes Blinkit sales data using Microsoft Excel.
 - Final interactive dashboard
 
 ## Preview
-![Dashboard](dashboard/dashboard_screenshot.png)
+![Dashboard](dashboard.png)
